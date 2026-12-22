@@ -387,9 +387,9 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     isoDate: '2026-12-12',
     readTime: '4 min read',
     title: '5 Desserts Every Chocolate Lover Must Try',
-    seoTitle: '5 Desserts Every Chocolate Lover Must Try | Crumb & Co.',
+    seoTitle: '5 Chocolate Desserts to Try | Crumb & Co.',
     seoDescription:
-      'From velvety Belgian truffle cake to raspberry dark chocolate layers, discover Crumb & Co.\u2019s five most-ordered artisan cocoa desserts.',
+      'Discover five must-try chocolate desserts from Crumb & Co., from velvety Belgian truffle cake to raspberry dark chocolate layers and truffles.',
     keywords: [
       'chocolate desserts',
       'Belgian chocolate truffle cake',
@@ -403,8 +403,10 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     author: 'Chef Aarav Mehta',
     body: [
       'Great chocolate desserts are rarely about sweetness alone. At Crumb & Co., we build every cocoa recipe around contrast: the bitter snap of 70% single-origin Belgian couverture balanced against silky cultured cream, bright fruit acidity, or a whisper of flaky sea salt.',
-      'Our Belgian Chocolate Truffle Cake remains the undisputed favourite for good reason. Warm ganache is emulsified slowly in small copper bowls before being swept between three plush layers of Dutch-process cocoa sponge.',
-      'If you love fruit with cocoa, the Raspberry Dark Chocolate Cake pairs deep roasted notes with house-simmered ruby berry compote. For an intimate evening, try our Ruby Noir Signature Entremet, our Espresso Brownie, or the hand-rolled Artisan Cocoa Truffle Box.',
+      'Our Belgian Chocolate Truffle Cake remains the undisputed favourite for good reason. Warm ganache is emulsified slowly in small copper bowls before being swept between three plush layers of Dutch-process cocoa sponge. It is completely eggless, yet cuts with the dense, satin richness of a classic European torte.',
+      'If you love fruit with cocoa, our Raspberry Dark Chocolate Cake pairs deep roasted chocolate notes with house-simmered ruby berry compote. The gentle tartness lifts every bite, making it a favourite for dinner parties and anniversary tables.',
+      'For moments that call for drama, the Ruby Noir Signature Entremet layers mirror-glazed berry mousse over crisp hazelnut praline feuilletine. Each forkful moves from glossy glaze to airy mousse to delicate crunch.',
+      'Finally, round out your tasting box with our Roasted Walnut Espresso Brownie and our hand-rolled Artisan Cocoa Truffle Box. Together, these five creations showcase the full range of our pastry kitchen—from fudgy everyday comfort to celebration centrepieces.',
     ],
     chefTip:
       'Bring refrigerated chocolate cakes to cool room temperature for 25 minutes before slicing—dip your knife in warm water and wipe dry between cuts for bakery-clean layers.',
@@ -417,9 +419,9 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     isoDate: '2026-12-05',
     readTime: '5 min read',
     title: 'The Art of Baking the Perfect Brownie',
-    seoTitle: 'The Art of Baking the Perfect Brownie | Crumb & Co.',
+    seoTitle: 'Baking the Perfect Brownie | Crumb & Co.',
     seoDescription:
-      'Learn how browned butter, dissolved sugar, and exact oven timing create a crackly top and fudgy centre in every batch of brownies.',
+      'Learn how browned butter, dissolved sugar, and exact oven timing create a glossy crackly top and rich fudgy centre in every brownie batch.',
     keywords: [
       'perfect fudge brownie',
       'how to bake brownies',
@@ -432,9 +434,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     imageAlt: 'Freshly baked dark chocolate fudge brownies cooling on a brass rack',
     author: 'Chef Meera Rao',
     body: [
-      'The difference between a cakey square and a truly unforgettable fudge brownie lives in two quiet decisions: how patiently you dissolve your sugar and how early you pull the tray from the oven.',
-      'We brown cultured butter until the milk solids smell deeply toasted and nutty, then fold it directly into chopped dark chocolate. That warmth melts the couverture gently without scorching delicate aromatics.',
-      'Finally, the iconic paper-thin shiny crust comes from whisking sugar thoroughly so it forms a fine meringue-like skin as soon as the batter meets oven heat. We pull every batch the moment the edges set while the centre still carries a gentle wobble.',
+      'The difference between a cakey square and a truly unforgettable fudge brownie lives in two quiet decisions: how patiently you dissolve your sugar and how early you pull the tray from the oven. Over-baking by even four minutes turns a molten heart dry and crumbly.',
+      'At Crumb & Co., every batch begins by browning cultured butter gently until the milk solids turn golden and smell deeply toasted and nutty. We then pour that warm butter straight over finely chopped 70% dark chocolate so the couverture melts smoothly without scorching delicate aromatics.',
+      'A pinch of freshly brewed Arabica espresso and flaky sea salt amplify the roasted cocoa without making the batter taste strongly of coffee. If you prefer texture, toasted Kashmir walnuts fold in beautifully at the very end alongside minimal sifted flour.',
+      'The iconic paper-thin shiny crust comes from whisking sugar thoroughly so it forms a fine meringue-like skin as soon as the batter meets steady oven heat. Resist the urge to open the oven door during the first twenty minutes while that delicate surface sets.',
+      'We pull every tray the moment the outer edges firm up while the centre still carries a gentle wobble. Residual heat finishes cooking the interior cleanly on the rack, giving you dense ribbons of fudge in every square.',
     ],
     chefTip:
       'Chill baked brownies overnight before slicing. Cooling sets the cocoa butter cleanly and concentrates both the espresso and toasted-butter notes.',
@@ -447,9 +451,9 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     isoDate: '2026-11-28',
     readTime: '3 min read',
     title: 'How to Choose the Perfect Celebration Cake',
-    seoTitle: 'How to Choose the Perfect Celebration Cake | Crumb & Co.',
+    seoTitle: 'Choosing a Celebration Cake | Crumb & Co.',
     seoDescription:
-      'Match sponge flavours, guest counts, and eggless cake options with Crumb & Co.\u2019s practical guide to birthdays and milestone gatherings.',
+      'Match sponge flavours, guest counts, and eggless cake options with our practical guide to ordering birthday and milestone celebration cakes.',
     keywords: [
       'celebration cake guide',
       'eggless birthday cakes',
@@ -462,9 +466,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     imageAlt: 'Two-tier celebration cake adorned with fresh berries and cream frosting',
     author: 'Chef Aarav Mehta',
     body: [
-      'Choosing a centerpiece cake starts with the table around it. For daytime garden brunches and family birthdays, bright profiles like Strawberry Velvet or Red Velvet Cheesecake feel light and welcoming after a generous meal.',
-      'For evening milestones, candlelit anniversaries, or dinner parties with espresso, lean into richer flavours such as Belgian Chocolate Truffle, Lotus Biscoff Cheesecake, or the mirror-glazed Ruby Noir Entremet.',
-      'As a simple rule of thumb, plan for 100g to 125g per guest for rich truffle or cheesecake cuts. Almost every creation in our menu is marked Eggless so everyone at the table can celebrate together without compromise.',
+      'Choosing a centrepiece cake starts with the table and time of day around it. For daytime garden brunches, bridal showers, and family birthdays, bright profiles like Strawberry Velvet or Red Velvet Cheesecake feel light, fragrant, and welcoming after a generous meal.',
+      'For evening milestones, candlelit anniversaries, or dinner parties served with coffee, lean into deeper, richer flavours such as Belgian Chocolate Truffle, Lotus Biscoff Cheesecake, or our mirror-glazed Ruby Noir Signature Entremet.',
+      'Portion planning keeps hosting stress-free. As a reliable rule of thumb, allow 100g to 125g per guest for rich truffle cakes or baked cheesecakes. A classic 1kg cake comfortably serves eight to ten generous slices, while gatherings of twenty or more shine with two complementary flavours side by side.',
+      'Dietary inclusivity matters on every celebration table. Almost every cake, brownie, and cheesecake on our menu is clearly marked Eggless so everyone can share the exact same dessert without settling for a separate slice.',
+      'When transporting your cake home, place the box flat on the vehicle floor rather than a tilted car seat, keep air conditioning running lightly, and refrigerate promptly until thirty minutes before serving.',
     ],
     chefTip:
       'Pair one rich dark chocolate cake with a lighter fruit tart or box of assorted cookies when hosting 12 or more guests with mixed tastes.',

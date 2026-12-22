@@ -37,21 +37,29 @@ export function BlogPage({
               aria-label="Breadcrumb"
               className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-light-on-surface-variant"
             >
-              <button
-                type="button"
-                onClick={() => onGoHome('top')}
+              <a
+                href="/"
+                onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                  e.preventDefault();
+                  onGoHome('top');
+                }}
                 className="hover:text-deep-burgundy transition-colors cursor-pointer"
               >
                 Home
-              </button>
+              </a>
               <span aria-hidden="true">/</span>
-              <button
-                type="button"
-                onClick={() => onGoHome('blogs')}
+              <a
+                href="/#blogs"
+                onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                  e.preventDefault();
+                  onGoHome('blogs');
+                }}
                 className="hover:text-deep-burgundy transition-colors cursor-pointer"
               >
                 Blogs
-              </button>
+              </a>
               <span aria-hidden="true">/</span>
               <span className="text-deep-burgundy">{article.title}</span>
             </nav>
@@ -59,7 +67,7 @@ export function BlogPage({
             <div className="flex flex-wrap items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.4px] text-deep-burgundy pt-1">
               <span>{article.category}</span>
               <span aria-hidden="true">·</span>
-              <span>{article.date}</span>
+              <time dateTime={`${article.isoDate}T09:00:00+05:30`}>{article.date}</time>
               <span aria-hidden="true">·</span>
               <span className="text-light-on-surface-variant">{article.readTime}</span>
             </div>

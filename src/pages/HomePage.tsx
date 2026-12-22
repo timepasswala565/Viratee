@@ -528,7 +528,8 @@ export function HomePage({
                     </a>
                     <div className="p-6 flex flex-col gap-2.5">
                       <span className="text-[12px] font-semibold uppercase tracking-[0.4px] text-deep-burgundy">
-                        {article.category} · {article.date}
+                        {article.category} ·{' '}
+                        <time dateTime={`${article.isoDate}T09:00:00+05:30`}>{article.date}</time>
                       </span>
                       <h3 className="font-headline text-[22px] font-semibold text-chocolate-brown leading-snug">
                         <a

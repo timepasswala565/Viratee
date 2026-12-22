@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -15,7 +16,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!sitemap\\.xml$|robots\\.txt$|assets/|src/assets/).*)",
+      "source": "/((?!sitemap\\.xml$|robots\\.txt$|assets/|src/assets/|menu$|blog/).*)",
       "destination": "/index.html"
     }
   ]
