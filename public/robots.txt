@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viratee-1v5w.vercel.app/sitemap.xml
