@@ -1,0 +1,733 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu &amp; Product Catalogue | Crumb &amp; Co. — The Art of Indulgence</title>
+  <meta name="description" content="Explore Crumb &amp; Co.&#39;s full artisan bakery menu: Belgian chocolate cakes, cheesecakes, fudge brownies, croissants, hampers, and handcrafted beverages in INR.">
+  <link rel="canonical" href="https://crumbandco.example.com/menu">
+  <link rel="icon" href="../../images/hero_chocolate_cake.jpg">
+  <meta property="og:title" content="Menu &amp; Product Catalogue — Crumb &amp; Co.">
+  <meta property="og:description" content="Browse 24+ freshly baked cakes, brownies, cheesecakes, pastries, and celebration hampers.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../../images/product_belgian_truffle.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://crumbandco.example.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Menu", "item": "https://crumbandco.example.com/menu" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Crumb & Co. Bakery Catalogue",
+        "numberOfItems": 24
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="00c5c965ffdcc884===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-burgundy': '#8E102B',
+        'on-deep-burgundy': '#FFFFFF',
+        'cherry-red': '#C8102E',
+        'on-cherry-red': '#FFFFFF',
+        'warm-cream': '#FFF1D6',
+        'on-warm-cream': '#351A16',
+        'chocolate-brown': '#351A16',
+        'on-chocolate-brown': '#FFF1D6',
+        'soft-beige': '#E8D5B8',
+        'on-soft-beige': '#351A16',
+        'pure-white': '#FFFFFF',
+        'on-pure-white': '#351A16',
+        'success': '#2E6B3E',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#8E102B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFDADA',
+        'light-on-primary-container': '#40000D',
+        'light-secondary': '#C8102E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD8',
+        'light-on-secondary-container': '#410007',
+        'light-tertiary': '#351A16',
+        'light-on-tertiary': '#FFF1D6',
+        'light-tertiary-container': '#E8D5B8',
+        'light-on-tertiary-container': '#351A16',
+        'light-surface': '#FFF1D6',
+        'light-on-surface': '#351A16',
+        'light-surface-variant': '#E8D5B8',
+        'light-on-surface-variant': '#4E4633',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDEFD4',
+        'light-surface-container': '#EFE1C7',
+        'light-surface-container-high': '#E8D5B8',
+        'light-outline': '#807660',
+        'light-outline-variant': '#D2C5AC',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'script-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '200ms',
+        'card-hover': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;0,700;0,800;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .nav-link-underline { position: relative; }
+    .nav-link-underline::after {
+      content: ""; position: absolute; left: 0; bottom: -4px; width: 100%; height: 2px;
+      background-color: #FFF1D6; transform: scaleX(0); transform-origin: right; transition: transform 220ms ease-out;
+    }
+    .nav-link-underline:hover::after,
+    .nav-link-underline.is-active::after {
+      transform: scaleX(1); transform-origin: left;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-cherry-red selection:text-on-cherry-red">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- STICKY NAVIGATION BAR (Shell Parity with Home) -->
+    <header class="sticky top-0 z-40 bg-deep-burgundy text-on-deep-burgundy border-b border-soft-beige/20 shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4">
+        <a href="../home/Home.html" class="flex items-center gap-3 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-warm-cream rounded-md">
+          <div class="w-10 h-10 rounded-full bg-warm-cream text-deep-burgundy flex items-center justify-center shadow-sm transition-transform duration-state-change group-hover:scale-105">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cake</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg tracking-tight text-warm-cream leading-none whitespace-nowrap" data-design-text-token="title-lg">Crumb &amp; Co.</span>
+            <span class="hidden sm:block font-script text-body-sm text-soft-beige leading-none mt-0.5" data-design-text-token="body-sm">A Little Sweetness. A Lot of Love.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" class="nav-link-underline font-label text-label-lg text-soft-beige hover:text-warm-cream transition-colors" data-design-text-token="label-lg">Home</a>
+          <a href="#catalogue" class="nav-link-underline is-active font-label text-label-lg text-warm-cream" data-design-text-token="label-lg">Menu</a>
+          <a href="../home/Home.html#our-story" class="nav-link-underline font-label text-label-lg text-soft-beige hover:text-warm-cream transition-colors" data-design-text-token="label-lg">Our Story</a>
+          <a href="../home/Home.html#blogs" class="nav-link-underline font-label text-label-lg text-soft-beige hover:text-warm-cream transition-colors" data-design-text-token="label-lg">Blogs</a>
+          <a href="#contact-footer" class="nav-link-underline font-label text-label-lg text-soft-beige hover:text-warm-cream transition-colors" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          <button id="focus-search-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Jump to menu search" class="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warm-cream/10 text-warm-cream hover:bg-warm-cream hover:text-deep-burgundy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+
+          <button id="wishlist-nav-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="View wishlist" class="relative inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warm-cream/10 text-warm-cream hover:bg-warm-cream hover:text-deep-burgundy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            <span id="wishlist-count-badge" class="hidden absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-cherry-red text-on-cherry-red font-label text-label-sm items-center justify-center tabular-nums">0</span>
+          </button>
+
+          <button id="open-cart-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-warm-cream text-deep-burgundy hover:bg-soft-beige transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1 rounded-full bg-cherry-red text-on-cherry-red font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">0</span>
+            </span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Open mobile navigation" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-warm-cream/10 text-warm-cream hover:bg-warm-cream hover:text-deep-burgundy transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu-panel" hidden class="md:hidden bg-chocolate-brown text-warm-cream border-t border-soft-beige/20 px-6 py-5">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-4">
+          <a href="../home/Home.html" class="font-label text-label-lg text-soft-beige py-1" data-design-text-token="label-lg">Home</a>
+          <a href="#catalogue" class="font-label text-label-lg text-warm-cream py-1" data-design-text-token="label-lg">Menu</a>
+          <a href="../home/Home.html#our-story" class="font-label text-label-lg text-soft-beige py-1" data-design-text-token="label-lg">Our Story</a>
+          <a href="../home/Home.html#blogs" class="font-label text-label-lg text-soft-beige py-1" data-design-text-token="label-lg">Blogs</a>
+          <a href="#contact-footer" class="font-label text-label-lg text-soft-beige py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="catalogue" class="flex-1">
+
+      <!-- EDITORIAL MENU HEADER -->
+      <section class="bg-deep-burgundy pt-4 pb-10 sm:pt-6 sm:pb-14 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="relative rounded-xl bg-warm-cream text-chocolate-brown p-6 sm:p-10 lg:p-12 shadow-xl border border-soft-beige overflow-hidden">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <div class="flex flex-col items-start gap-3 max-w-2xl">
+                <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-light-on-surface-variant">
+                  <a href="../home/Home.html" class="hover:text-deep-burgundy">Home</a>
+                  <span aria-hidden="true">/</span>
+                  <span class="text-deep-burgundy">Menu &amp; Catalogue</span>
+                </nav>
+                <span class="font-script text-script-md text-cherry-red" data-design-text-token="script-md">Freshly baked every morning</span>
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-chocolate-brown text-balance" data-design-text-token="display-lg">
+                  The Patisserie Catalogue
+                </h1>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Browse 24 handcrafted cakes, brownies, cheesecakes, pastries, and festive hampers—made in small batches with pure butter and Belgian couverture.
+                </p>
+              </div>
+              <div class="flex items-center gap-3 bg-pure-white px-5 py-3.5 rounded-lg border border-light-outline-variant shadow-sm shrink-0">
+                <span class="w-3 h-3 rounded-full bg-success inline-block" aria-hidden="true"></span>
+                <span class="font-label text-label-lg text-chocolate-brown" data-design-text-token="label-lg">Eggless Options Marked</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED CHEF'S PICKS STRIP -->
+      <section class="py-10 px-4 sm:px-6 lg:px-8 bg-soft-beige/50 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex items-center justify-between gap-4 mb-6">
+            <div>
+              <span class="font-script text-script-md text-deep-burgundy" data-design-text-token="script-md">This week&#39;s highlights</span>
+              <h2 class="font-headline text-headline-md text-chocolate-brown" data-design-text-token="headline-md">Featured Creations</h2>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="flex items-center gap-4 bg-pure-white rounded-lg p-3.5 border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCi-2yv1UXgvIW7U2Kv3p_vhGO8qZeyDZB955Mshn5L6p6gWH6TMug2qouT4KtVkM6d1DVb9RvScWzL0V9Imqb0IdOajzE589TUUzAqWk0e7-lg9GaOlVm64_XRbYy-VrD1Bhic6gGtDbI67HM7_gIAdNf5MiZ7kjpNW9pNWOwZbxKpQ58aoh5kBjcIDThBTN-9BXPmBmoHTqCWlYFknKMQjBW6PxuimKEPRtOaQqqWSvnWKBFBAN2wccgkvl6LhBpXrA" alt="Belgian Chocolate Truffle Cake" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="a896fedb9eba5241===../../images/product_belgian_truffle.jpg">
+              <div class="flex-1 min-w-0">
+                <span class="font-label text-label-sm text-cherry-red uppercase" data-design-text-token="label-sm">#1 Best Seller</span>
+                <h3 class="font-headline text-title-md text-chocolate-brown truncate" data-design-text-token="title-md">Belgian Chocolate Truffle</h3>
+                <span class="font-body text-body-md text-deep-burgundy tabular-nums" data-design-text-token="body-md">₹1,250</span>
+              </div>
+              <button type="button" data-featured-add="belgian-truffle" aria-label="Add Belgian Chocolate Truffle Cake to cart" class="featured-add-btn w-10 h-10 rounded-full bg-deep-burgundy text-on-deep-burgundy flex items-center justify-center hover:bg-cherry-red transition-colors shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-4 bg-pure-white rounded-lg p-3.5 border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1clMT-VXDqQZaJ2P9RY4JpS2hfXoqp_N7uEkk0lgmLFNIynSnLlndvifURWUpIvz8ZCkib46n8Yoy3yqthZn17D0j-DUnpWh0Ss47gNWqwKBZ_Ot2ohzVKgC2oovnEm1EYDkDaB0dgUuA4dBV_ZjdBIDdE68sgBBaIQsNht3LXQwfwt6YuTH-jdPAY_-8QOmQP6dak2O7O3dgvdECdJJW6MPbfCHEXXtPb7XPfkQV5Na7QBoyioN4Ym2P7A" alt="Ruby Noir Mirror Entremet" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="06714bb087bee569===../../images/signature_entremet.jpg">
+              <div class="flex-1 min-w-0">
+                <span class="font-label text-label-sm text-cherry-red uppercase" data-design-text-token="label-sm">Chef&#39;s Signature</span>
+                <h3 class="font-headline text-title-md text-chocolate-brown truncate" data-design-text-token="title-md">Ruby Noir Entremet</h3>
+                <span class="font-body text-body-md text-deep-burgundy tabular-nums" data-design-text-token="body-md">₹1,650</span>
+              </div>
+              <button type="button" data-featured-add="ruby-noir-entremet" aria-label="Add Ruby Noir Entremet to cart" class="featured-add-btn w-10 h-10 rounded-full bg-deep-burgundy text-on-deep-burgundy flex items-center justify-center hover:bg-cherry-red transition-colors shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-4 bg-pure-white rounded-lg p-3.5 border border-light-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlS0HTdAiPaOf2Nr2o84QJEq3eflVkxJHjLOLoZhFht9x1tT7TbUkUIGklzU99dtCBNfkvvmNZAF6V_BdNDDtQsYvUcyRUKvQrnsh8icR9WKozgNTfGrR_XNOkFB2AVS9BIke6E0rdxMpisqbOyaI3MfMHu-pr9Mg6sX7Fa2fsX-S54WsoHTPfV0I-pC0WqH_ESW5K-yGaa8R6PFE0rjWZMLpgOZoRX-4qznRHxaZC2PXIfDXr6f35RDCDPdJsxKlv6P43zQ" alt="Grand Celebration Hamper" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="ed2c19130da67a56===../../images/product_celebration_hamper.jpg">
+              <div class="flex-1 min-w-0">
+                <span class="font-label text-label-sm text-cherry-red uppercase" data-design-text-token="label-sm">Gift Favorite</span>
+                <h3 class="font-headline text-title-md text-chocolate-brown truncate" data-design-text-token="title-md">Grand Celebration Hamper</h3>
+                <span class="font-body text-body-md text-deep-burgundy tabular-nums" data-design-text-token="body-md">₹2,450</span>
+              </div>
+              <button type="button" data-featured-add="grand-celebration-hamper" aria-label="Add Grand Celebration Hamper to cart" class="featured-add-btn w-10 h-10 rounded-full bg-deep-burgundy text-on-deep-burgundy flex items-center justify-center hover:bg-cherry-red transition-colors shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEARCH, FILTERS, SORT & PRODUCT GRID -->
+      <section class="py-12 px-4 sm:px-6 lg:px-8 bg-warm-cream">
+        <div class="max-w-7xl mx-auto flex flex-col gap-8">
+
+          <!-- Controls Row: Search, Dietary Toggle, Sort -->
+          <div class="bg-pure-white rounded-xl p-5 border border-light-outline-variant shadow-sm flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+            <div class="relative flex-1">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-light-on-surface-variant text-title-md">search</span>
+              <label for="menu-search" class="sr-only">Search menu products</label>
+              <input id="menu-search" type="search" placeholder="Search cakes, brownies, croissants, hampers..." class="w-full rounded-full border border-light-outline bg-light-surface-container-low pl-11 pr-4 py-2.5 font-body text-body-md text-chocolate-brown placeholder:text-light-on-surface-variant focus:border-deep-burgundy focus:ring-1 focus:ring-deep-burgundy">
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <button id="eggless-toggle-btn" type="button" aria-pressed="false" class="inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 font-label text-label-lg text-chocolate-brown hover:border-success transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-success inline-block" aria-hidden="true"></span>
+                <span>Eggless Only</span>
+              </button>
+
+              <div class="flex items-center gap-2">
+                <label for="sort-select" class="font-label text-label-sm text-light-on-surface-variant">Sort by</label>
+                <select id="sort-select" class="rounded-full border border-light-outline bg-light-surface-container-low px-4 py-2.5 font-body text-body-sm text-chocolate-brown focus:border-deep-burgundy focus:ring-1 focus:ring-deep-burgundy">
+                  <option value="popular">Most Popular</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- 13 Category Filter Pills -->
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter by category">
+            <button type="button" data-cat="All" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-deep-burgundy text-on-deep-burgundy transition-colors">All (24)</button>
+            <button type="button" data-cat="Cakes" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Cakes</button>
+            <button type="button" data-cat="Pastries" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Pastries</button>
+            <button type="button" data-cat="Brownies" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Brownies</button>
+            <button type="button" data-cat="Cookies" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Cookies</button>
+            <button type="button" data-cat="Cupcakes" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Cupcakes</button>
+            <button type="button" data-cat="Donuts" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Donuts</button>
+            <button type="button" data-cat="Cheesecakes" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Cheesecakes</button>
+            <button type="button" data-cat="Chocolates" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Chocolates</button>
+            <button type="button" data-cat="Breads" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Breads</button>
+            <button type="button" data-cat="Desserts" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Desserts</button>
+            <button type="button" data-cat="Beverages" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Beverages</button>
+            <button type="button" data-cat="Hampers" class="cat-pill rounded-full px-4 py-2 font-label text-label-lg bg-pure-white text-chocolate-brown border border-light-outline-variant hover:border-deep-burgundy transition-colors">Hampers</button>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <p id="results-summary" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Showing 24 of 24 creations</p>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="catalogue-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shell Parity with Home) -->
+    <footer id="contact-footer" class="bg-chocolate-brown text-soft-beige pt-14 pb-8 px-4 sm:px-6 lg:px-8 border-t border-soft-beige/15">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-soft-beige/15">
+        <div class="flex flex-col gap-3">
+          <span class="font-headline text-title-lg text-warm-cream" data-design-text-token="title-lg">Crumb &amp; Co.</span>
+          <span class="font-script text-script-md text-soft-beige" data-design-text-token="script-md">A Little Sweetness. A Lot of Love.</span>
+          <p class="font-body text-body-sm text-soft-beige/80 max-w-xs" data-design-text-token="body-sm">
+            Artisan cakes, handcrafted brownies, and celebration desserts baked fresh daily. (Demo college design project).
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-warm-cream" data-design-text-token="title-md">Quick Links</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm">
+            <li><a href="../home/Home.html" class="hover:text-warm-cream transition-colors">Home</a></li>
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Menu &amp; Catalogue</a></li>
+            <li><a href="../home/Home.html#our-story" class="hover:text-warm-cream transition-colors">Our Story</a></li>
+            <li><a href="../home/Home.html#blogs" class="hover:text-warm-cream transition-colors">Baking Journal</a></li>
+            <li><a href="../home/Home.html#newsletter" class="hover:text-warm-cream transition-colors">Pastry Club</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-warm-cream" data-design-text-token="title-md">Menu Categories</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm">
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Celebration Cakes</a></li>
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Cheesecakes &amp; Entremets</a></li>
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Fudge Brownies &amp; Cookies</a></li>
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Croissants &amp; Pastries</a></li>
+            <li><a href="#catalogue" class="hover:text-warm-cream transition-colors">Festive Hampers</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h3 class="font-headline text-title-md text-warm-cream" data-design-text-token="title-md">Visit &amp; Contact (Demo)</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-soft-beige/90">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">location_on</span>
+              <span>14 Willow Bakery Lane, Bandra West (Demo)</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">schedule</span>
+              <span>Daily: 9:00 AM – 10:00 PM</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+              <span>hello@crumbandco.demo</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-soft-beige/80">
+        <span>© 2026 Crumb &amp; Co. — The Art of Indulgence. SYBBA Web Design Project.</span>
+        <div class="flex items-center gap-6">
+          <a href="#catalogue" class="hover:text-warm-cream">Privacy Policy</a>
+          <a href="#catalogue" class="hover:text-warm-cream">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- INTERACTIVE CART DRAWER -->
+  <div id="cart-drawer-backdrop" hidden class="fixed inset-0 z-50 bg-chocolate-brown/60 flex justify-end">
+    <aside role="dialog" aria-modal="true" aria-label="Your Dessert Cart" class="w-full max-w-md bg-warm-cream text-chocolate-brown h-full flex flex-col shadow-2xl">
+      <div class="px-6 py-5 border-b border-light-outline-variant flex items-center justify-between">
+        <div>
+          <h2 class="font-headline text-title-lg text-chocolate-brown" data-design-text-token="title-lg">Your Dessert Box</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Frontend demo cart — no payment required</p>
+        </div>
+        <button id="close-cart-btn" type="button" aria-label="Close cart" class="w-9 h-9 rounded-full bg-pure-white border border-light-outline-variant flex items-center justify-center hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4"></div>
+      <div class="p-6 border-t border-light-outline-variant bg-pure-white flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+          <span id="cart-subtotal" class="font-headline text-title-lg text-deep-burgundy tabular-nums" data-design-text-token="title-lg">₹0</span>
+        </div>
+        <button id="demo-checkout-btn" type="button" class="w-full rounded-full bg-deep-burgundy text-on-deep-burgundy py-3.5 font-label text-label-lg hover:bg-cherry-red transition-colors">
+          <span data-design-text-token="label-lg">Proceed to Demo Checkout</span>
+        </button>
+        <p id="demo-checkout-msg" hidden class="font-body text-body-sm text-success text-center">Demo order placed! Thank you for exploring Crumb &amp; Co.</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- PRODUCT QUICK VIEW MODAL -->
+  <div id="quick-view-modal" hidden class="fixed inset-0 z-50 bg-chocolate-brown/60 flex items-center justify-center p-4">
+    <div role="dialog" aria-modal="true" aria-labelledby="qv-title" class="bg-warm-cream text-chocolate-brown rounded-xl max-w-2xl w-full overflow-hidden shadow-2xl border border-soft-beige grid grid-cols-1 md:grid-cols-2">
+      <div class="aspect-square bg-pure-white">
+        <img id="qv-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCi-2yv1UXgvIW7U2Kv3p_vhGO8qZeyDZB955Mshn5L6p6gWH6TMug2qouT4KtVkM6d1DVb9RvScWzL0V9Imqb0IdOajzE589TUUzAqWk0e7-lg9GaOlVm64_XRbYy-VrD1Bhic6gGtDbI67HM7_gIAdNf5MiZ7kjpNW9pNWOwZbxKpQ58aoh5kBjcIDThBTN-9BXPmBmoHTqCWlYFknKMQjBW6PxuimKEPRtOaQqqWSvnWKBFBAN2wccgkvl6LhBpXrA" alt class="w-full h-full object-cover" data-stitch-original-src="a896fedb9eba5241===../../images/product_belgian_truffle.jpg">
+      </div>
+      <div class="p-6 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span id="qv-diet" class="inline-flex items-center gap-1.5 font-label text-label-sm text-success">
+              <span class="w-2 h-2 rounded-full bg-success"></span>
+              Eggless
+            </span>
+            <button id="close-qv-btn" type="button" aria-label="Close product details" class="w-8 h-8 rounded-full bg-pure-white flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md">close</span>
+            </button>
+          </div>
+          <h3 id="qv-title" class="font-headline text-headline-md text-chocolate-brown"></h3>
+          <span id="qv-price" class="font-body text-title-lg text-deep-burgundy tabular-nums"></span>
+          <p id="qv-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+          <p id="qv-ingredients" class="font-body text-body-sm text-chocolate-brown/80 pt-2 border-t border-light-outline-variant"></p>
+        </div>
+        <button id="qv-add-btn" type="button" class="w-full rounded-full bg-deep-burgundy text-on-deep-burgundy py-3 font-label text-label-lg hover:bg-cherry-red transition-colors">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="a896fedb9eba5241===../../images/product_belgian_truffle.jpg|||88c555ab98ccb5f1===../../images/product_raspberry_dark_choc.jpg|||06714bb087bee569===../../images/signature_entremet.jpg|||bc2762465c139c38===../../images/product_red_velvet.jpg|||a07f864c58ec9381===../../images/product_biscoff_cheesecake.jpg|||28e5d5d3398a807f===../../images/product_fudge_brownie.jpg|||f59c5c11d26b8cad===../../images/blog_perfect_brownie.jpg|||2a4cf72a8cd616bb===../../images/product_butter_croissant.jpg|||2a4cf72a8cd616bb===../../images/product_butter_croissant.jpg|||0e5e983c5672bd7f===../../images/product_choc_chip_cookies.jpg|||0e5e983c5672bd7f===../../images/product_choc_chip_cookies.jpg|||578335e066e79632===../../images/product_strawberry_cupcake.jpg|||578335e066e79632===../../images/product_strawberry_cupcake.jpg|||3144a2b87486f01f===../../images/product_glazed_donut.jpg|||3144a2b87486f01f===../../images/product_glazed_donut.jpg|||dbb96873c4fe371d===../../images/product_artisan_truffles.jpg|||dbb96873c4fe371d===../../images/product_artisan_truffles.jpg|||56e457c590df0fa8===../../images/product_sourdough_loaf.jpg|||56e457c590df0fa8===../../images/product_sourdough_loaf.jpg|||5d32afb2796139a1===../../images/product_tiramisu_jar.jpg|||5d32afb2796139a1===../../images/product_tiramisu_jar.jpg|||0eb34be7143be58a===../../images/product_iced_mocha.jpg|||0eb34be7143be58a===../../images/product_iced_mocha.jpg|||ed2c19130da67a56===../../images/product_celebration_hamper.jpg">
+    (function () {
+      const CATALOGUE = [
+        { id: 'belgian-truffle', name: 'Belgian Chocolate Truffle Cake', category: 'Cakes', price: 1250, popularity: 99, eggless: true, desc: 'Velvety 70% dark chocolate ganache layered over moist Dutch-cocoa sponge.', ingredients: '70% Belgian Couverture, Cultured Butter, Dutch Cocoa. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCi-2yv1UXgvIW7U2Kv3p_vhGO8qZeyDZB955Mshn5L6p6gWH6TMug2qouT4KtVkM6d1DVb9RvScWzL0V9Imqb0IdOajzE589TUUzAqWk0e7-lg9GaOlVm64_XRbYy-VrD1Bhic6gGtDbI67HM7_gIAdNf5MiZ7kjpNW9pNWOwZbxKpQ58aoh5kBjcIDThBTN-9BXPmBmoHTqCWlYFknKMQjBW6PxuimKEPRtOaQqqWSvnWKBFBAN2wccgkvl6LhBpXrA' },
+        { id: 'raspberry-dark-choc', name: 'Raspberry Dark Chocolate Cake', category: 'Cakes', price: 1450, popularity: 96, eggless: false, desc: 'Intense dark chocolate sponge layered with ruby raspberry compote.', ingredients: 'Fresh Raspberries, 70% Dark Chocolate, Cocoa Sponge. Allergens: Dairy, Gluten, Egg.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAZcE9bDDObZjFvtpK-aka91a7zuHxZ_0DqoCL4TQv75mHZaQ_5MWHtpjEZFsf-L8oHg5O0z5NOP6hHnlq2AOMuIZNHTpMeJwEWZrAcVyArAuz8RbUE2a5Nbfp_gRgB7S_HBGzWx1qCM0wKwmXrgWQEMeP0XW8cS1-J4b7iptI82QMsgeb1zLGIJWA2WHxr8f9m9SvWTrLiBbgntPhg-0uxxuiUxVMQLNKdfhOMTfw4B01Y066BLhhbBZkc62fmPWR5Fm4TV04' },
+        { id: 'ruby-noir-entremet', name: 'Ruby Noir Signature Entremet', category: 'Cakes', price: 1650, popularity: 94, eggless: false, desc: 'Mirror-glazed berry mousse dome over crisp hazelnut praline feuilletine.', ingredients: 'Raspberry Puree, Dark Couverture, Hazelnut Praline. Allergens: Dairy, Nuts, Egg.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB1clMT-VXDqQZaJ2P9RY4JpS2hfXoqp_N7uEkk0lgmLFNIynSnLlndvifURWUpIvz8ZCkib46n8Yoy3yqthZn17D0j-DUnpWh0Ss47gNWqwKBZ_Ot2ohzVKgC2oovnEm1EYDkDaB0dgUuA4dBV_ZjdBIDdE68sgBBaIQsNht3LXQwfwt6YuTH-jdPAY_-8QOmQP6dak2O7O3dgvdECdJJW6MPbfCHEXXtPb7XPfkQV5Na7QBoyioN4Ym2P7A' },
+        { id: 'red-velvet-cheesecake', name: 'Red Velvet Cheesecake', category: 'Cheesecakes', price: 980, popularity: 95, eggless: true, desc: 'Crimson cocoa velvet sponge crowned with whipped vanilla cream cheese.', ingredients: 'Cream Cheese, Cocoa, Cultured Buttermilk, Vanilla. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCe8RtGHKOJJQldXok86pO47Sx0HerpsSVUau1OerCaaHMuasnjAZyA6bSzD8_AdnjkgIYK3qSWm-f6cejv88b4qr6W6xNBrM0dnkERNwC8aCmthSjfiAzJuECKIMxrDOURq-S68yA49HGZXF7OzM6gS8Er7QL1xUK5tmYtjFT3-KdNiCY7JPWTs16jemThOSAe4s4Tpne8zMuvpcHLnGiu2E6jcYZneIhpLGWqMGjZwYUyuYFRMJeqbtN4WA' },
+        { id: 'lotus-biscoff-cheesecake', name: 'Lotus Biscoff Cheesecake', category: 'Cheesecakes', price: 1120, popularity: 93, eggless: true, desc: 'Baked spiced-caramel cheesecake finished with warm Biscoff spread.', ingredients: 'Speculoos Biscuits, Cream Cheese, Caramel Spread. Allergens: Dairy, Gluten, Soy.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrACqkYgRsDSOwrfTVGkACrqHTJKuy8vmzHuxbXN1GPiO8eCV2k7c_dP0warY8f6CH4u1wPQaIYpxCtT2dqvcdXMpye6TsIlHQgWBzZv9s3ml4v9Or8j8gDpn7YtPs5eJeiB5PjBaGYkvP1OUJHTi4a8ICR8TPA4tqOIzBfmAd7-emNq79QG79XrjibU2qDMOvxCstHxzuvuJmNK1qNKn8RjJHCq1uTmUpJ-NCyzmTHa8FjBK46sE3l_aEam5FV1rdi04CvF3g' },
+        { id: 'choc-fudge-brownie', name: 'Chocolate Fudge Brownie', category: 'Brownies', price: 240, popularity: 98, eggless: true, desc: 'Crackly-top dark chocolate brownie with a molten fudge centre.', ingredients: 'Dark Chocolate, Browned Butter, Cane Sugar, Sea Salt. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDGYlz7dCQy-9Qq_rJ0gijHsuQOtCbOyASOwdq4wqJRAXIU3uX08MiN34i574M0OlzxlfDexrLcdLtdyxVqiibFMqJbLiahQnQzsX2_kolK0LCnWZQXc2heQt4xRkElvnpgTUWD3AV4lL0hei0an08ob3Nu6jXSSomawOrmXZGbZPulhxosALNhckd09gT_fOoz3p5_uVkzoTkkh3M3CjFNZ5hRRV8ebYS4TcCiC0Uafgd7Emu3rv40DOBPxI6gwvM' },
+        { id: 'walnut-espresso-brownie', name: 'Roasted Walnut Espresso Brownie', category: 'Brownies', price: 270, popularity: 87, eggless: true, desc: 'Rich espresso-infused fudge brownie studded with toasted Kashmir walnuts.', ingredients: 'Dark Chocolate, Arabica Espresso, Walnuts, Butter. Allergens: Dairy, Gluten, Tree Nuts.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDD-hTo1eQb1RHCCen1e7bmFShKHrIHk5TbsKOZrAZc_TdbfSS4y0BcvnpX0dfDu0eXE8fjbWQ3tsyeZo4ONfV4LVrBcVxraRayqqbhdi-8Iq0ifE4YnFTK3YbMs54gbfQzVlEU9depqS6pCYAvSkCEppx6CxmELqHRWYGa_Hxa-cU7YZ35i0S14TvKkXU9jR32wTDI9M9clMIhr5hD6k-EzNB6g1z1W2_CBdAM8iTxKC4M3im8RvnEaGFQgBUbwA' },
+        { id: 'classic-butter-croissant', name: 'Classic Butter Croissant', category: 'Pastries', price: 195, popularity: 92, eggless: true, desc: '27-layer laminated French-butter pastry baked to a crisp honeycomb.', ingredients: 'Cultured Butter, Stone-Ground Flour, Milk. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC8RXZ3oO9GnoCryUFS3vvtCXgR7Tn9UkbPRN9fqq0JVDGLLNr3wQD8G7UhAq0kpvNmtK-Fuc7jryRLSYEnYCENB0omZgUbcwZLPvKCxbXXmP701-1pBTchUMkVOjl87rw6qY94MkMFdGbLr7-rXTEBh46cVgqCnSVgVRYHX-2-lk5JDrExVdsaN29ev1ppAvg71I4TP060Bsof1AinUX6io4zc7Lr0VYO7ERkzXHukzIeZ3PZbB9MJqrY93me42gp0woU' },
+        { id: 'pain-au-chocolat', name: 'Pain au Chocolat', category: 'Pastries', price: 230, popularity: 89, eggless: true, desc: 'Flaky croissant dough wrapped around two batons of 70% dark chocolate.', ingredients: 'Cultured Butter, Dark Chocolate Batons, Flour. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC8RXZ3oO9GnoCryUFS3vvtCXgR7Tn9UkbPRN9fqq0JVDGLLNr3wQD8G7UhAq0kpvNmtK-Fuc7jryRLSYEnYCENB0omZgUbcwZLPvKCxbXXmP701-1pBTchUMkVOjl87rw6qY94MkMFdGbLr7-rXTEBh46cVgqCnSVgVRYHX-2-lk5JDrExVdsaN29ev1ppAvg71I4TP060Bsof1AinUX6io4zc7Lr0VYO7ERkzXHukzIeZ3PZbB9MJqrY93me42gp0woU' },
+        { id: 'choc-chip-cookies', name: 'Chocolate Chip Cookies (Box of 4)', category: 'Cookies', price: 320, popularity: 91, eggless: true, desc: 'Thick bakery cookies studded with melted dark chocolate chunks and sea salt.', ingredients: 'Brown Butter, Dark Chocolate Chunks, Demerara Sugar. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC3jQrJ5vjfFhxb0Qs7O10sb186uxzmcBX_3HPwbz_nJzOaycTqNQOMj6iU3ZsaN0KoEWkByqRc8BLw3sZkygLGVqKSxZJcb3ydgTePQT5dm4FV-A_JEYVgCedvLKg0j-s0XpVjpkKOhgOB7AS48lQdfJkIUja9kxAb58ncSY8bHXFzYtTzkf1ujcflSEJ6sKihhD0nJjWipEuVbyaZPruAXzo0WwVjdIiLXSYuO9XVl-Kp4XdGqB0G7N96lvSTHGUd8k_y' },
+        { id: 'double-cocoa-cookie', name: 'Double Cocoa Sea Salt Cookies', category: 'Cookies', price: 340, popularity: 84, eggless: true, desc: 'Fudgy Dutch-cocoa cookies folded with white and dark chocolate chips.', ingredients: 'Dutch Cocoa, White & Dark Couverture, Butter. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC3jQrJ5vjfFhxb0Qs7O10sb186uxzmcBX_3HPwbz_nJzOaycTqNQOMj6iU3ZsaN0KoEWkByqRc8BLw3sZkygLGVqKSxZJcb3ydgTePQT5dm4FV-A_JEYVgCedvLKg0j-s0XpVjpkKOhgOB7AS48lQdfJkIUja9kxAb58ncSY8bHXFzYtTzkf1ujcflSEJ6sKihhD0nJjWipEuVbyaZPruAXzo0WwVjdIiLXSYuO9XVl-Kp4XdGqB0G7N96lvSTHGUd8k_y' },
+        { id: 'strawberry-cupcake', name: 'Strawberry Velvet Cupcake', category: 'Cupcakes', price: 180, popularity: 90, eggless: true, desc: 'Fluffy vanilla bean sponge topped with whipped fresh strawberry buttercream.', ingredients: 'Fresh Strawberries, Madagascar Vanilla, Butter. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFEvbGUSrWNRMmvipboEq23gZfQ_4M1qMhS16Gkq88QZoRTP9i_hx3_5wZOFlq0w09nmDww5oSj43L7KGhhC4dPyzukEElWWEUAMem9sRyQYExsW42vSTR0tngT0dAGR-UkxJe_qgmfgvHW-ALodQ3YzEgSh9ATRJFS-tQHLW5HEfM-QswOoXg9wCx6_Ql263qmEcfbzPVg5KxRNoaaa7k-zZT9usE2VJdzjIOFYZPigbrZUm-C5z3Ne2Z7F8scUWYyTZ-xA' },
+        { id: 'salted-caramel-cupcake', name: 'Salted Caramel Cocoa Cupcake', category: 'Cupcakes', price: 190, popularity: 85, eggless: true, desc: 'Dark cocoa cupcake filled with liquid caramel and caramelised frosting.', ingredients: 'Cocoa, Sea Salt Caramel, Whipped Cream. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFEvbGUSrWNRMmvipboEq23gZfQ_4M1qMhS16Gkq88QZoRTP9i_hx3_5wZOFlq0w09nmDww5oSj43L7KGhhC4dPyzukEElWWEUAMem9sRyQYExsW42vSTR0tngT0dAGR-UkxJe_qgmfgvHW-ALodQ3YzEgSh9ATRJFS-tQHLW5HEfM-QswOoXg9wCx6_Ql263qmEcfbzPVg5KxRNoaaa7k-zZT9usE2VJdzjIOFYZPigbrZUm-C5z3Ne2Z7F8scUWYyTZ-xA' },
+        { id: 'dark-glaze-donut', name: 'Belgian Ganache Brioche Donut', category: 'Donuts', price: 175, popularity: 88, eggless: true, desc: 'Pillow-soft brioche ring dipped in glossy dark chocolate and pistachios.', ingredients: 'Brioche Dough, Belgian Chocolate, Pistachios. Allergens: Dairy, Gluten, Nuts.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBP8pQlD_Vhy1k17WlgHErhWeoGTylF-ELr1ZpXiEB6zU3jmeeQ8wHez4OlLyM2upDL8a4fKBH1fn1E829Z9_Ydm2cktD8K52qfrxir1vWqlXiBPIVmGnn6bLNHIZNzbuIF2utauE8EML3s6HAO6oYLkFrbHVqLkIurahAm0VMH3AH4lm1CN2URKl0UVWUYAe8l0FnUasiutlWWQynz3Z3N872FLzZSQY-qzkeHgJR55odAXSrj9wAWdLlpN5QZgw' },
+        { id: 'raspberry-pistachio-donut', name: 'Raspberry Rose Glazed Donut', category: 'Donuts', price: 185, popularity: 83, eggless: true, desc: 'Hand-glazed berry icing finished with crushed Iranian pistachios.', ingredients: 'Brioche Dough, Fresh Raspberry Glaze, Pistachios. Allergens: Dairy, Gluten, Nuts.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBP8pQlD_Vhy1k17WlgHErhWeoGTylF-ELr1ZpXiEB6zU3jmeeQ8wHez4OlLyM2upDL8a4fKBH1fn1E829Z9_Ydm2cktD8K52qfrxir1vWqlXiBPIVmGnn6bLNHIZNzbuIF2utauE8EML3s6HAO6oYLkFrbHVqLkIurahAm0VMH3AH4lm1CN2URKl0UVWUYAe8l0FnUasiutlWWQynz3Z3N872FLzZSQY-qzkeHgJR55odAXSrj9wAWdLlpN5QZgw' },
+        { id: 'artisan-truffle-box', name: 'Artisan Cocoa Truffle Box (12 pcs)', category: 'Chocolates', price: 890, popularity: 86, eggless: true, desc: 'Hand-rolled dark ganache truffles dusted in bittersweet cocoa and espresso.', ingredients: '70% Dark Couverture, Fresh Cream, Cocoa Powder. Allergens: Dairy.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBCEQ5f1mlPA1C08SBEm1nrjOnCG8jM1evRnzHIufHghvZyL_MKfx5OoPsoEqkdVWBYX6-96kvC-5K8fHgfNRvvndpwMrE-0Yuz0QNVsbhxgO8GQ52Pv6JKbeUDxX0b0k103CJukVvBMCn1RzkfTbEkNm3zIGeS5T7KkL7qGKwPbq5bcvKQyQfFFzbEE9zo6lWAApbBT3QUPCWuU8YrqMqNbi5QrkoHvbbqAg26teiDy-EkWSZSfm0c2hUEmvUfaDbLDA8' },
+        { id: 'hazelnut-praline-bonbons', name: 'Hazelnut Praline Bonbons (9 pcs)', category: 'Chocolates', price: 780, popularity: 81, eggless: true, desc: 'Crisp chocolate shells filled with silky roasted Piedmont hazelnut praline.', ingredients: 'Roasted Hazelnuts, Milk & Dark Chocolate. Allergens: Dairy, Tree Nuts.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBCEQ5f1mlPA1C08SBEm1nrjOnCG8jM1evRnzHIufHghvZyL_MKfx5OoPsoEqkdVWBYX6-96kvC-5K8fHgfNRvvndpwMrE-0Yuz0QNVsbhxgO8GQ52Pv6JKbeUDxX0b0k103CJukVvBMCn1RzkfTbEkNm3zIGeS5T7KkL7qGKwPbq5bcvKQyQfFFzbEE9zo6lWAApbBT3QUPCWuU8YrqMqNbi5QrkoHvbbqAg26teiDy-EkWSZSfm0c2hUEmvUfaDbLDA8' },
+        { id: 'country-sourdough', name: '36-Hour Country Sourdough Boule', category: 'Breads', price: 290, popularity: 85, eggless: true, desc: 'Naturally leavened artisan boule with caramelized crust and open crumb.', ingredients: 'Organic Stone-Ground Wheat, Sea Salt, Wild Levain. Allergens: Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrALBpDfxCsM_fq2G1WR2idIjuaTfmNbrMQJzqITWxKFJWxLAlAilVsQ1vyDHj4oPkQz-3QbgjCh_2lK3y6fTGXjND4-0IaqXIYt8gnKhTFOm9O-YA49OKneysrR5UIrOPp1sBkXc5UD3RHX_J80AeMH2PUmnnXtiAYI6Eo_h3Of3y5C5OdnBvtazrleHsrJMfq57xlAALT-xAgZUCSllsBghgSO3tKme_QLcqfYQJ-Gg-9yDJyFE3zthgXttlnj1v2t' },
+        { id: 'french-brioche-loaf', name: 'Golden Butter Brioche Loaf', category: 'Breads', price: 310, popularity: 82, eggless: false, desc: 'Featherlight, rich French brioche loaf ideal for weekend French toast.', ingredients: 'Cultured Butter, Free-Range Eggs, Flour, Milk. Allergens: Dairy, Gluten, Egg.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrALBpDfxCsM_fq2G1WR2idIjuaTfmNbrMQJzqITWxKFJWxLAlAilVsQ1vyDHj4oPkQz-3QbgjCh_2lK3y6fTGXjND4-0IaqXIYt8gnKhTFOm9O-YA49OKneysrR5UIrOPp1sBkXc5UD3RHX_J80AeMH2PUmnnXtiAYI6Eo_h3Of3y5C5OdnBvtazrleHsrJMfq57xlAALT-xAgZUCSllsBghgSO3tKme_QLcqfYQJ-Gg-9yDJyFE3zthgXttlnj1v2t' },
+        { id: 'espresso-tiramisu-jar', name: 'Classic Espresso Tiramisu Jar', category: 'Desserts', price: 360, popularity: 94, eggless: true, desc: 'House-baked savoiardi soaked in Arabica espresso with mascarpone cream.', ingredients: 'Mascarpone, Espresso, Savoiardi, Cocoa. Allergens: Dairy, Gluten.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAIml0YqUDmB_j09NxXN7_Nm9GVhe_-MUpI7nbQsiYYkvEUmpywXmq81VekXpKJiP5E4nKK71SLde8qB1HcYzzirzpQ76sf2pWYkzCPJ8RBupmzmsjGRP03QxpGXem86SM2y5Wm76nMdfjGsnuw2JsMheSmq-dTzYb03IfE-tUxfHfcESPZqB4h0Vvp6qw8YQB7G7KM_VNTDHsMKhzX2MFv-qHTcUCuwekdR1CylCWRMiZU2oD9k4xIw3Pe3ZhD' },
+        { id: 'berry-panna-cotta', name: 'Vanilla Bean Berry Jar', category: 'Desserts', price: 320, popularity: 80, eggless: true, desc: 'Silky Madagascar vanilla cream layered with tart cherry-raspberry compote.', ingredients: 'Fresh Cream, Vanilla Bean, Mixed Berries. Allergens: Dairy.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAIml0YqUDmB_j09NxXN7_Nm9GVhe_-MUpI7nbQsiYYkvEUmpywXmq81VekXpKJiP5E4nKK71SLde8qB1HcYzzirzpQ76sf2pWYkzCPJ8RBupmzmsjGRP03QxpGXem86SM2y5Wm76nMdfjGsnuw2JsMheSmq-dTzYb03IfE-tUxfHfcESPZqB4h0Vvp6qw8YQB7G7KM_VNTDHsMKhzX2MFv-qHTcUCuwekdR1CylCWRMiZU2oD9k4xIw3Pe3ZhD' },
+        { id: 'belgian-iced-mocha', name: 'Belgian Dark Chocolate Iced Mocha', category: 'Beverages', price: 260, popularity: 88, eggless: true, desc: 'Double-shot house espresso shaken with melted dark chocolate and cold milk.', ingredients: 'Single-Origin Espresso, 70% Dark Chocolate, Milk. Allergens: Dairy.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCi7ryGIsvSPLbX2GqQJCL0Abdvqk03uOc6EBmVZvKWtak3GlqqsImwf9XBbyuSjej0h-Gkn9VuCUTh_MLwEWSJT883dz6UzeKu3hJUTkWt4JKpI1t9Djx4Ny35wGiCLfdvvNnNDp8zj-7xdsy2Yvr6fSelb8mukZiLBGvW_ZXvCNKwkGy0h-xcGmyT1esqbZEwnzVVTk-4T9gmgqpHU8c9L0ay_Aj68X2p6xR0AJnlufTR3EtuZghf-BN_p0A' },
+        { id: 'spiced-hot-chocolate', name: 'Velvet Spiced Hot Chocolate', category: 'Beverages', price: 250, popularity: 86, eggless: true, desc: 'Thick European-style melted couverture hot chocolate with cinnamon warmth.', ingredients: 'Belgian Couverture, Fresh Cream, Cinnamon. Allergens: Dairy.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCi7ryGIsvSPLbX2GqQJCL0Abdvqk03uOc6EBmVZvKWtak3GlqqsImwf9XBbyuSjej0h-Gkn9VuCUTh_MLwEWSJT883dz6UzeKu3hJUTkWt4JKpI1t9Djx4Ny35wGiCLfdvvNnNDp8zj-7xdsy2Yvr6fSelb8mukZiLBGvW_ZXvCNKwkGy0h-xcGmyT1esqbZEwnzVVTk-4T9gmgqpHU8c9L0ay_Aj68X2p6xR0AJnlufTR3EtuZghf-BN_p0A' },
+        { id: 'grand-celebration-hamper', name: 'Grand Celebration Gift Hamper', category: 'Hampers', price: 2450, popularity: 97, eggless: true, desc: 'Signature burgundy ribbon box with brownies, cookies, truffles, and mini cake.', ingredients: 'Assorted Eggless Brownies, Cookies, Truffles, Mini Cake. Allergens: Dairy, Gluten, Nuts.', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBlS0HTdAiPaOf2Nr2o84QJEq3eflVkxJHjLOLoZhFht9x1tT7TbUkUIGklzU99dtCBNfkvvmNZAF6V_BdNDDtQsYvUcyRUKvQrnsh8icR9WKozgNTfGrR_XNOkFB2AVS9BIke6E0rdxMpisqbOyaI3MfMHu-pr9Mg6sX7Fa2fsX-S54WsoHTPfV0I-pC0WqH_ESW5K-yGaa8R6PFE0rjWZMLpgOZoRX-4qznRHxaZC2PXIfDXr6f35RDCDPdJsxKlv6P43zQ' }
+      ];
+
+      let cart = [];
+      let wishlist = [];
+      let activeCategory = 'All';
+      let egglessOnly = false;
+      let searchQuery = '';
+      let sortBy = 'popular';
+
+      const grid = document.getElementById('catalogue-grid');
+      const resultsSummary = document.getElementById('results-summary');
+      const cartCountBadge = document.getElementById('cart-count-badge');
+      const wishlistCountBadge = document.getElementById('wishlist-count-badge');
+      const cartDrawer = document.getElementById('cart-drawer-backdrop');
+      const cartItemsContainer = document.getElementById('cart-items-container');
+      const cartSubtotalEl = document.getElementById('cart-subtotal');
+      const demoCheckoutMsg = document.getElementById('demo-checkout-msg');
+
+      function formatINR(amount) {
+        return '₹' + amount.toLocaleString('en-IN');
+      }
+
+      function getFilteredProducts() {
+        let items = CATALOGUE.slice();
+        if (activeCategory !== 'All') items = items.filter(p => p.category === activeCategory);
+        if (egglessOnly) items = items.filter(p => p.eggless);
+        if (searchQuery) {
+          const q = searchQuery.toLowerCase();
+          items = items.filter(p => p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.category.toLowerCase().includes(q));
+        }
+        if (sortBy === 'price-asc') items.sort((a, b) => a.price - b.price);
+        else if (sortBy === 'price-desc') items.sort((a, b) => b.price - a.price);
+        else items.sort((a, b) => b.popularity - a.popularity);
+        return items;
+      }
+
+      function renderCatalogue() {
+        const list = getFilteredProducts();
+        resultsSummary.textContent = `Showing ${list.length} of ${CATALOGUE.length} creations`;
+
+        if (list.length === 0) {
+          grid.innerHTML = '<div class="col-span-full text-center py-14 bg-pure-white rounded-xl border border-light-outline-variant"><p class="font-headline text-title-lg text-chocolate-brown">No desserts matched those filters</p><p class="font-body text-body-md text-light-on-surface-variant mt-1">Try clearing your search or switching back to All categories.</p></div>';
+          return;
+        }
+
+        grid.innerHTML = list.map(product => {
+          const isWished = wishlist.includes(product.id);
+          return `
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-lg bg-pure-white border border-light-outline-variant p-4 gap-4 shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+              <div class="flex flex-col gap-3">
+                <div class="relative aspect-square w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+                  <button type="button" data-wish-id="${product.id}" aria-label="Toggle wishlist for ${product.name}" class="wish-btn absolute top-2.5 right-2.5 w-9 h-9 rounded-full bg-pure-white/95 text-deep-burgundy flex items-center justify-center shadow-sm hover:bg-deep-burgundy hover:text-pure-white transition-colors">
+                    <span class="material-symbols-outlined text-title-md" style="${isWished ? "font-variation-settings: 'FILL' 1;" : ''}">${isWished ? 'favorite' : 'favorite_border'}</span>
+                  </button>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1.5 font-label text-label-sm ${product.eggless ? 'text-success' : 'text-deep-burgundy'}">
+                    <span class="w-2 h-2 rounded-full ${product.eggless ? 'bg-success' : 'bg-deep-burgundy'} inline-block" aria-hidden="true"></span>
+                    ${product.eggless ? 'Eggless' : 'Classic'}
+                  </span>
+                  <span class="font-body text-title-md text-deep-burgundy tabular-nums">${formatINR(product.price)}</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-chocolate-brown">${product.name}</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">${product.desc}</p>
+              </div>
+              <footer class="flex items-center gap-2 pt-2 border-t border-light-outline-variant">
+                <button type="button" data-add-id="${product.id}" class="add-cart-btn flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-deep-burgundy text-on-deep-burgundy px-4 py-2.5 font-label text-label-lg hover:bg-cherry-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span>Add to Cart</span>
+                </button>
+                <button type="button" data-qv-id="${product.id}" aria-label="View details for ${product.name}" class="qv-btn w-10 h-10 rounded-full border border-light-outline-variant text-chocolate-brown flex items-center justify-center hover:bg-light-surface-container transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </footer>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function renderCart() {
+        const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+        cartCountBadge.querySelector('span').textContent = String(totalItems);
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML = `<div class="flex-1 flex flex-col items-center justify-center text-center gap-3 py-12"><div class="w-16 h-16 rounded-full bg-light-surface-container flex items-center justify-center text-deep-burgundy"><span class="material-symbols-outlined text-headline-lg" aria-hidden="true">shopping_bag</span></div><h3 class="font-headline text-title-lg text-chocolate-brown">Your dessert box is empty</h3><p class="font-body text-body-sm text-light-on-surface-variant max-w-xs">Select any creation from our 24-item menu to add it here.</p></div>`;
+          cartSubtotalEl.textContent = '₹0';
+          return;
+        }
+        cartSubtotalEl.textContent = formatINR(cart.reduce((sum, item) => sum + item.price * item.qty, 0));
+        cartItemsContainer.innerHTML = cart.map(item => `
+          <div class="flex items-center gap-4 bg-pure-white p-3 rounded-lg border border-light-outline-variant">
+            <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-md object-cover">
+            <div class="flex-1 min-w-0">
+              <h4 class="font-headline text-title-md text-chocolate-brown truncate">${item.name}</h4>
+              <span class="font-body text-body-sm text-deep-burgundy tabular-nums">${formatINR(item.price)}</span>
+              <div class="flex items-center gap-2 mt-2">
+                <button type="button" data-qty-dec="${item.id}" aria-label="Decrease quantity" class="w-7 h-7 rounded-full border border-light-outline-variant flex items-center justify-center text-chocolate-brown hover:bg-light-surface-container">-</button>
+                <span class="font-label text-label-sm tabular-nums w-5 text-center">${item.qty}</span>
+                <button type="button" data-qty-inc="${item.id}" aria-label="Increase quantity" class="w-7 h-7 rounded-full border border-light-outline-variant flex items-center justify-center text-chocolate-brown hover:bg-light-surface-container">+</button>
+              </div>
+            </div>
+            <button type="button" data-remove-id="${item.id}" aria-label="Remove ${item.name}" class="text-light-on-surface-variant hover:text-cherry-red">
+              <span class="material-symbols-outlined text-title-md">delete</span>
+            </button>
+          </div>
+        `).join('');
+      }
+
+      function addToCart(productId) {
+        const product = CATALOGUE.find(p => p.id === productId);
+        if (!product) return;
+        const existing = cart.find(i => i.id === productId);
+        if (existing) existing.qty += 1;
+        else cart.push({ ...product, qty: 1 });
+        demoCheckoutMsg.hidden = true;
+        renderCart();
+        cartDrawer.hidden = false;
+      }
+
+      // Category Pills
+      document.querySelectorAll('.cat-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          activeCategory = pill.dataset.cat;
+          document.querySelectorAll('.cat-pill').forEach(p => {
+            p.classList.remove('bg-deep-burgundy', 'text-on-deep-burgundy');
+            p.classList.add('bg-pure-white', 'text-chocolate-brown', 'border', 'border-light-outline-variant');
+          });
+          pill.classList.remove('bg-pure-white', 'text-chocolate-brown', 'border', 'border-light-outline-variant');
+          pill.classList.add('bg-deep-burgundy', 'text-on-deep-burgundy');
+          renderCatalogue();
+        });
+      });
+
+      // Search, Eggless Toggle, Sort
+      const menuSearch = document.getElementById('menu-search');
+      menuSearch.addEventListener('input', () => { searchQuery = menuSearch.value.trim(); renderCatalogue(); });
+      document.getElementById('focus-search-btn').addEventListener('click', () => { menuSearch.scrollIntoView({ behavior: 'smooth', block: 'center' }); menuSearch.focus(); });
+
+      const egglessBtn = document.getElementById('eggless-toggle-btn');
+      egglessBtn.addEventListener('click', () => {
+        egglessOnly = !egglessOnly;
+        egglessBtn.setAttribute('aria-pressed', String(egglessOnly));
+        egglessBtn.classList.toggle('border-success', egglessOnly);
+        egglessBtn.classList.toggle('bg-pure-white', egglessOnly);
+        renderCatalogue();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => { sortBy = e.target.value; renderCatalogue(); });
+
+      // Featured Quick Add
+      document.querySelectorAll('.featured-add-btn').forEach(btn => {
+        btn.addEventListener('click', () => addToCart(btn.dataset.featuredAdd));
+      });
+
+      // Grid Delegation
+      grid.addEventListener('click', function (e) {
+        const addBtn = e.target.closest('.add-cart-btn');
+        if (addBtn) { addToCart(addBtn.dataset.addId); return; }
+        const wishBtn = e.target.closest('.wish-btn');
+        if (wishBtn) {
+          const id = wishBtn.dataset.wishId;
+          wishlist = wishlist.includes(id) ? wishlist.filter(w => w !== id) : [...wishlist, id];
+          if (wishlist.length > 0) {
+            wishlistCountBadge.textContent = String(wishlist.length);
+            wishlistCountBadge.classList.remove('hidden');
+            wishlistCountBadge.classList.add('inline-flex');
+          } else {
+            wishlistCountBadge.classList.add('hidden');
+            wishlistCountBadge.classList.remove('inline-flex');
+          }
+          renderCatalogue();
+          return;
+        }
+        const qvBtn = e.target.closest('.qv-btn');
+        if (qvBtn) {
+          const product = CATALOGUE.find(p => p.id === qvBtn.dataset.qvId);
+          if (!product) return;
+          document.getElementById('qv-img').src = product.image;
+          document.getElementById('qv-img').alt = product.name;
+          document.getElementById('qv-title').textContent = product.name;
+          document.getElementById('qv-price').textContent = formatINR(product.price);
+          document.getElementById('qv-desc').textContent = product.desc;
+          document.getElementById('qv-ingredients').textContent = product.ingredients;
+          document.getElementById('qv-add-btn').dataset.productId = product.id;
+          document.getElementById('quick-view-modal').hidden = false;
+        }
+      });
+
+      // Cart Drawer & Modal
+      document.getElementById('open-cart-btn').addEventListener('click', () => { cartDrawer.hidden = false; });
+      document.getElementById('close-cart-btn').addEventListener('click', () => { cartDrawer.hidden = true; });
+      cartItemsContainer.addEventListener('click', function (e) {
+        const inc = e.target.closest('[data-qty-inc]');
+        const dec = e.target.closest('[data-qty-dec]');
+        const rem = e.target.closest('[data-remove-id]');
+        if (inc) { const i = cart.find(x => x.id === inc.dataset.qtyInc); if (i) i.qty += 1; }
+        else if (dec) { const i = cart.find(x => x.id === dec.dataset.qtyDec); if (i) { i.qty -= 1; if (i.qty <= 0) cart = cart.filter(x => x.id !== i.id); } }
+        else if (rem) { cart = cart.filter(x => x.id !== rem.dataset.removeId); }
+        renderCart();
+      });
+      document.getElementById('demo-checkout-btn').addEventListener('click', () => {
+        if (cart.length === 0) return;
+        cart = [];
+        renderCart();
+        demoCheckoutMsg.hidden = false;
+      });
+      document.getElementById('close-qv-btn').addEventListener('click', () => { document.getElementById('quick-view-modal').hidden = true; });
+      document.getElementById('qv-add-btn').addEventListener('click', function () {
+        document.getElementById('quick-view-modal').hidden = true;
+        addToCart(this.dataset.productId);
+      });
+
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobilePanel = document.getElementById('mobile-menu-panel');
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobilePanel.hidden;
+        mobilePanel.hidden = !isHidden;
+        mobileBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      renderCatalogue();
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>

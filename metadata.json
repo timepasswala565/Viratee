@@ -1,0 +1,6 @@
+{
+  "name": "Crumb & Co. — The Art of Indulgence",
+  "description": "An artisan bakery and patisserie web application featuring handcrafted Belgian chocolate cakes, cheesecakes, brownies, pastries, celebration hampers, full filterable menu, wishlist, and dessert box cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

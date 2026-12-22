@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-burgundy: #8E102B;
+  --color-on-deep-burgundy: #FFFFFF;
+  --color-cherry-red: #C8102E;
+  --color-on-cherry-red: #FFFFFF;
+  --color-warm-cream: #FFF1D6;
+  --color-on-warm-cream: #351A16;
+  --color-chocolate-brown: #351A16;
+  --color-on-chocolate-brown: #FFF1D6;
+  --color-soft-beige: #E8D5B8;
+  --color-on-soft-beige: #351A16;
+  --color-pure-white: #FFFFFF;
+  --color-on-pure-white: #351A16;
+  --color-success: #2E6B3E;
+  --color-on-success: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --color-light-primary: #8E102B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FFDADA;
+  --color-light-on-primary-container: #40000D;
+  --color-light-secondary: #C8102E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDAD8;
+  --color-light-on-secondary-container: #410007;
+  --color-light-tertiary: #351A16;
+  --color-light-on-tertiary: #FFF1D6;
+  --color-light-tertiary-container: #E8D5B8;
+  --color-light-on-tertiary-container: #351A16;
+  --color-light-surface: #FFF1D6;
+  --color-light-on-surface: #351A16;
+  --color-light-surface-variant: #E8D5B8;
+  --color-light-on-surface-variant: #4E4633;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FDEFD4;
+  --color-light-surface-container: #EFE1C7;
+  --color-light-surface-container-high: #E8D5B8;
+  --color-light-outline: #807660;
+  --color-light-outline-variant: #D2C5AC;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Afacad Flux", system-ui, sans-serif;
+  --font-body: "Afacad Flux", system-ui, sans-serif;
+  --font-label: "Afacad Flux", system-ui, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-warm-cream);
+    color: var(--color-chocolate-brown);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-cherry-red);
+    color: var(--color-on-cherry-red);
+  }
+}
+
+.hero-perspective {
+  perspective: 1200px;
+}
+
+.cake-3d-stage {
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(8px) rotate(-3deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 4.8s ease-in-out infinite;
+}
+
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #FFF1D6;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline.is-active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+@keyframes drawerSlideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes modalFadeScale {
+  from { opacity: 0; transform: scale(0.97) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes backdropFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-in {
+  animation: modalFadeScale 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-backdrop-in {
+  animation: backdropFade 200ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-drawer-in,
+  .animate-modal-in,
+  .animate-backdrop-in {
+    animation: none;
+  }
+  .cake-3d-stage {
+    transition: none;
+  }
+}
